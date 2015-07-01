@@ -11,3 +11,17 @@ Summative assessment:
 
 
 Top Twelve From Software Carpentry Havard
+* Accessing the resource. SSH, File Transfers
+* Introduction to the resource. Job Scheduling, Queues/Partitions, File systems
+* Interactive Jobs
+* Job Submission. Batch Jobs, Job arrays
+* Job Arrays
+* Software and MPI. Module usage, MPI jobs
+* File Handling
+* Parallel/Concurrent serial strategies/workflows
+* Evaluating Program Scaling
+* Diagnosing Job Failure
+* Understanding Types of Parallelism
+* Parallel Data Processing
+
+
