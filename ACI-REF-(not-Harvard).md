@@ -10,18 +10,18 @@ What should be in six half-hour lessons?
 Summative assessment:
 
 
-Top Twelve From Software Carpentry Havard 
-* Accessing the resource. SSH, File Transfers - 1
-* Introduction to the resource. Job Scheduling, Queues/Partitions, File systems - 1
+Top Twelve From Software Carpentry Harvard 
+* Accessing the resource. SSH, File Transfers - 2
+* Introduction to the resource. Job Scheduling, Queues/Partitions, File systems - 2
 * Interactive Jobs - 1
-* Job Submission. Batch Jobs - 1
+* Job Submission. Batch Jobs - 2
 * Job Arrays - 1
 * Software and MPI. Module usage, MPI jobs - 1
 * File Handling
-* Parallel/Concurrent serial strategies/workflows
-* Evaluating Program Scaling
+* Parallel/Concurrent serial strategies/workflows - 1
+* Evaluating Program Scaling - 1
 * Diagnosing Job Failure
-* Understanding Types of Parallelism
+* Understanding Types of Parallelism - 1
 * Parallel Data Processing
 
 
