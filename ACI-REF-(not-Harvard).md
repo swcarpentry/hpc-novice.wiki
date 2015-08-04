@@ -1,3 +1,12 @@
+So I was talking to Bob about this a bit while at the XSEDE meeting, and right now with Martin.  How does this look to consolidate/remove overlap and get a good flow?  I would like comments and then perhaps we can do a division of the labor and work these up to finish up the software carpentry training:
+1)	Introduction to HPC – General HPC terms, architecture, file systems, data storage
+2)	Accessing the resource – SSH, file transfer, environment, modules
+3)	Batch system – job submission, queues, interactive batch jobs, job arrays
+4)	Concurrent Serial Strategies
+5)	Types of Parallelism and  their use
+6)	Evaluation of scaling and diagnosing of job failures
+
+
 What should be in six half-hour lessons?
 
 1.  Accessing the resource. SSH, File Transfers
@@ -23,5 +32,4 @@ Top Twelve From Software Carpentry Harvard
 * Diagnosing Job Failure
 * Understanding Types of Parallelism - 6
 * Parallel Data Processing 
-
 
