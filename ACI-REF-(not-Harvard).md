@@ -1,4 +1,5 @@
-So I was talking to Bob about this a bit while at the XSEDE meeting, and right now with Martin.  How does this look to consolidate/remove overlap and get a good flow?  I would like comments and then perhaps we can do a division of the labor and work these up to finish up the software carpentry training:
+So I was talking to Bob about this a bit while at the XSEDE meeting, and right now with Martin.  How does this look to consolidate/remove overlap and get a good flow?  I would like comments and then perhaps we can do a division of the labor and work these up to finish up the software carpentry training -- Anita
+
 1)	Introduction to HPC – General HPC terms, architecture, file systems, data storage
 2)	Accessing the resource – SSH, file transfer, environment, modules
 3)	Batch system – job submission, queues, interactive batch jobs, job arrays
