@@ -17,8 +17,7 @@ What should be in six half-hour lessons?
 5.  Job Submission. Batch Jobs
 6.  Sixth formative assessment
 
-Summative assessment:
-
+Summative assessment on :
 
 Top Twelve From Software Carpentry Harvard 
 * Accessing the resource. SSH, File Transfers - 7
@@ -33,4 +32,22 @@ Top Twelve From Software Carpentry Harvard
 * Diagnosing Job Failure
 * Understanding Types of Parallelism - 6
 * Parallel Data Processing 
+
+
+Top topics (definite)
+* Introduction to the resource. Job Scheduling, Queues/Partitions, File systems - 7
+* Accessing the resource. SSH, File Transfers - 7
+* Job Submission. Batch Jobs - 7
+* Understanding Types of Parallelism - 6
+* Software and MPI. Module usage, MPI jobs - 6
+
+
+Last topic (revote):
+* Interactive Jobs - 
+* Job Arrays - 
+* File Handling - 
+* Parallel/Concurrent serial strategies/workflows - 
+* Evaluating Program Scaling - 
+* Diagnosing Job Failure - 
+* Parallel Data Processing - 
 
